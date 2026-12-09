@@ -1,0 +1,6 @@
+repository = "https://github.com/Gavinin/openidea-rainbow-code"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/Gavinin/openidea-rainbow-code/releases/download/v0.3.0/gavinin.openidea-rainbow-code-0.3.0.oiplugin"
+sha256 = "1b838d26d62c6314b20b72c9ac20d33f6cc739243262001a2aa933dbb25f0112"
